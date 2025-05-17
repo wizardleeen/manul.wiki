@@ -1,19 +1,19 @@
-## Endpoint
+# Endpoint
 * GET /schema
 * Result: [Result](#Result)
 
-## Schema
+# Schema
 
-### Result
+## Result
 * code: int
 > 0 for success, non-zero for failure
 * message: string
 * data: [Response](#Response)
 
-### Response
+## Response
 * classes: [Class](#Class)[]
 
-### Class
+## Class
 * access: string
 > values: public, private, protected, package
 * tag: string
@@ -29,57 +29,57 @@
 * classes: [Class](#Class)[]
 * enumConstants: [EnumConstant](#EnumConstant)[]
 
-### Constructor
+## Constructor
 * parameters: [Parameter](#Parameter)[]
 
-### Field
+## Field
 * access: string
 * name: string
 * type: [Type](#Type)
 
-### Method
+## Method
 * access: string
 * abstract: bool
 * name: string
 * parameters: [Parameter](#Parameter)[]
 * returnType: [Type](#Type)
 
-### EnumConstant
+## EnumConstant
 * name: string
 
-### Parameter
+## Parameter
 * name: string
 * type: [Type](#Type)
 
-### Type
+## Type
 > Subtypes: [PrimitiveType](#PrimitiveType), [ClassType](#ClassType), [ArrayType](#ArrayType), [UnionType](#UnionType)
 * kind: string
 > Indicates the specific subtype
 
-### PrimitiveType
+## PrimitiveType
 * kind: string
 > value: primitive
 * name: string
 > values: byte, short, int, long, float, double, boolean, char, string, never, any, null
 
-### ClassType
+## ClassType
 * kind: string
 > value: class
 * qualifiedName: string
 
-### ArrayType
+## ArrayType
 * kind: string
 > value: array
 * elementType: [Type](#Type)
 
-### UnionType
+## UnionType
 * kind: string
 > value: union
 * alternatives: [Type](#Type)[]
 
-## Example
+# Example
 
-### Kiwi Code
+## Kiwi Code
 ```kotlin
 class Product(
     var name: string,
@@ -131,7 +131,7 @@ enum Category {
 }
 ```
 
-### Schema Response
+## Schema Response
 ```json
 {
   "code": 0,
