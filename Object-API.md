@@ -75,9 +75,9 @@ All endpoints require an `X-App-ID: <app-id>` header. Responses use the [Result 
 # Result Schema
 | Field | Type | Description |
 | :--- | :------- | :------ |
-| code  | int| 0 for success, non-zero for failure |
-| message | string | | 
-| data | T | |
+| `code`  | `int`| `0` for success, non-zero for failure |
+| `message` | `string` | | 
+| `data` | `T` | |
 
 
 
