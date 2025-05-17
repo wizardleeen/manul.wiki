@@ -154,6 +154,27 @@ enum Category {
                 "name": "string",
                 "kind": "primitive"
               }
+            },
+            {
+              "name": "price",
+              "type": {
+                "name": "double",
+                "kind": "primitive"
+              }
+            },
+            {
+              "name": "stock",
+              "type": {
+                "name": "int",
+                "kind": "primitive"
+              }
+            },
+            {
+              "name": "category",
+              "type": {
+                "qualifiedName": "Category",
+                "kind": "class"
+              }
             }
           ]
         },
@@ -165,9 +186,43 @@ enum Category {
               "name": "string",
               "kind": "primitive"
             }
+          },
+          {
+            "access": "public",
+            "name": "price",
+            "type": {
+              "name": "double",
+              "kind": "primitive"
+            }
+          },
+          {
+            "access": "public",
+            "name": "stock",
+            "type": {
+              "name": "int",
+              "kind": "primitive"
+            }
+          },
+          {
+            "access": "public",
+            "name": "category",
+            "type": {
+              "qualifiedName": "Category",
+              "kind": "class"
+            }
           }
         ],
         "methods": [
+          {
+            "access": "private",
+            "isAbstract": false,
+            "name": "__category__",
+            "parameters": [],
+            "returnType": {
+              "qualifiedName": "Category",
+              "kind": "class"
+            }
+          },
           {
             "access": "public",
             "isAbstract": false,
@@ -189,6 +244,131 @@ enum Category {
         ],
         "classes": [],
         "enumConstants": []
+      },
+      {
+        "access": "public",
+        "tag": "enum",
+        "isAbstract": false,
+        "name": "Category",
+        "qualifiedName": "Category",
+        "superTypes": [
+          {
+            "qualifiedName": "java.lang.Enum",
+            "kind": "class"
+          }
+        ],
+        "constructor": {
+          "parameters": [
+            {
+              "name": "enum$name",
+              "type": {
+                "name": "string",
+                "kind": "primitive"
+              }
+            },
+            {
+              "name": "enum$ordinal",
+              "type": {
+                "name": "int",
+                "kind": "primitive"
+              }
+            }
+          ]
+        },
+        "fields": [],
+        "methods": [
+          {
+            "access": "public",
+            "isAbstract": false,
+            "name": "values",
+            "parameters": [],
+            "returnType": {
+              "elementType": {
+                "qualifiedName": "Category",
+                "kind": "class"
+              },
+              "kind": "array"
+            }
+          },
+          {
+            "access": "public",
+            "isAbstract": false,
+            "name": "valueOf",
+            "parameters": [
+              {
+                "name": "name",
+                "type": {
+                  "alternatives": [
+                    {
+                      "name": "string",
+                      "kind": "primitive"
+                    },
+                    {
+                      "name": "null",
+                      "kind": "primitive"
+                    }
+                  ],
+                  "kind": "union"
+                }
+              }
+            ],
+            "returnType": {
+              "alternatives": [
+                {
+                  "qualifiedName": "Category",
+                  "kind": "class"
+                },
+                {
+                  "name": "null",
+                  "kind": "primitive"
+                }
+              ],
+              "kind": "union"
+            }
+          },
+          {
+            "access": "public",
+            "isAbstract": false,
+            "name": "__init_ELECTRONICS__",
+            "parameters": [],
+            "returnType": {
+              "qualifiedName": "Category",
+              "kind": "class"
+            }
+          },
+          {
+            "access": "public",
+            "isAbstract": false,
+            "name": "__init_CLOTHING__",
+            "parameters": [],
+            "returnType": {
+              "qualifiedName": "Category",
+              "kind": "class"
+            }
+          },
+          {
+            "access": "public",
+            "isAbstract": false,
+            "name": "__init_OTHER__",
+            "parameters": [],
+            "returnType": {
+              "qualifiedName": "Category",
+              "kind": "class"
+            }
+          }
+        ],
+        "classes": [],
+        "enumConstants": [
+          {
+            "name": "ELECTRONICS"
+          },
+          {
+            "name": "CLOTHING"
+          },
+          {
+            "name": "OTHER"
+          }
+        ]
       },
       {
         "access": "public",
@@ -306,134 +486,10 @@ enum Category {
         ],
         "classes": [],
         "enumConstants": []
-      },
-      {
-        "access": "public",
-        "tag": "enum",
-        "isAbstract": false,
-        "name": "Category",
-        "qualifiedName": "Category",
-        "superTypes": [
-          {
-            "qualifiedName": "java.lang.Enum",
-            "kind": "class"
-          }
-        ],
-        "constructor": {
-          "parameters": [
-            {
-              "name": "enum$name",
-              "type": {
-                "name": "string",
-                "kind": "primitive"
-              }
-            },
-            {
-              "name": "enum$ordinal",
-              "type": {
-                "name": "int",
-                "kind": "primitive"
-              }
-            }
-          ]
-        },
-        "fields": [],
-        "methods": [
-          {
-            "access": "public",
-            "isAbstract": false,
-            "name": "values",
-            "parameters": [],
-            "returnType": {
-              "elementType": {
-                "qualifiedName": "Category",
-                "kind": "class"
-              },
-              "kind": "array"
-            }
-          },
-          {
-            "access": "public",
-            "isAbstract": false,
-            "name": "valueOf",
-            "parameters": [
-              {
-                "name": "name",
-                "type": {
-                  "alternatives": [
-                    {
-                      "name": "string",
-                      "kind": "primitive"
-                    },
-                    {
-                      "name": "null",
-                      "kind": "primitive"
-                    }
-                  ],
-                  "kind": "union"
-                }
-              }
-            ],
-            "returnType": {
-              "alternatives": [
-                {
-                  "name": "null",
-                  "kind": "primitive"
-                },
-                {
-                  "qualifiedName": "Category",
-                  "kind": "class"
-                }
-              ],
-              "kind": "union"
-            }
-          },
-          {
-            "access": "public",
-            "isAbstract": false,
-            "name": "__init_ELECTRONICS__",
-            "parameters": [],
-            "returnType": {
-              "qualifiedName": "Category",
-              "kind": "class"
-            }
-          },
-          {
-            "access": "public",
-            "isAbstract": false,
-            "name": "__init_CLOTHING__",
-            "parameters": [],
-            "returnType": {
-              "qualifiedName": "Category",
-              "kind": "class"
-            }
-          },
-          {
-            "access": "public",
-            "isAbstract": false,
-            "name": "__init_OTHER__",
-            "parameters": [],
-            "returnType": {
-              "qualifiedName": "Category",
-              "kind": "class"
-            }
-          }
-        ],
-        "classes": [],
-        "enumConstants": [
-          {
-            "name": "ELECTRONICS"
-          },
-          {
-            "name": "CLOTHING"
-          },
-          {
-            "name": "OTHER"
-          }
-        ]
       }
     ]
   }
 }
+```
 
 
