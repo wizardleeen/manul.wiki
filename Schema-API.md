@@ -62,7 +62,7 @@
 * kind: string
 > value: primitive
 * name: string
-> values: byte, short, int, long, float, double, boolean, char, never, any, null
+> values: byte, short, int, long, float, double, boolean, char, string, never, any, null
 
 ### ClassType
 * kind: string
