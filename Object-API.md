@@ -55,7 +55,7 @@ All endpoints require an `X-App-ID: <app-id>` header. Responses use the [Result 
         }
         ```
 
-### 3. Method Invocation
+## Method Invocation
 *   **`POST /api/<receiver>/<method-name>`**
     *   `<receiver>`: Object ID (instance methods), Bean Name (bean methods), or Class Path (static methods).
 *   **Request Body (JSON):** Method arguments.
