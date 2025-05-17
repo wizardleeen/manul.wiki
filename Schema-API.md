@@ -1,5 +1,3 @@
-# Schema API
-
 ## Endpoint
 * GET /schema
 * Result: [Result](#Result)
