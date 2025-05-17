@@ -19,7 +19,7 @@ Convert names (e.g., foo.bar.BazService) to paths (e.g., foo/bar/baz-service):
 | `child objects`         | Array of Objects         |
 
 # Endpoints
-All endpoints require an X-App-ID: <app-id> header. Responses use the [Result Schema](#result-schema).
+All endpoints require an `X-App-ID: <app-id>` header. Responses use the [Result Schema](#result-schema).
 
 ## Object Creation
 
