@@ -1,10 +1,8 @@
-# Automatic Page Generation for Kiwi Programs
-
-## Objective
+# Objective
 
 To automatically generate web user interfaces for entities and operations defined in a Kiwi program.
 
-## Kiwi Program Code Example
+# Kiwi Program Code Example
 ```kotlin
 @Label("类目")
 enum Category {
@@ -60,9 +58,9 @@ class Order(
 ```
 
 
-## Generated UI Components
+# Generated UI Components
 
-### Object Creation Pages
+## Object Creation Pages
 
 Forms for instantiating new objects
 
@@ -103,7 +101,7 @@ Forms for instantiating new objects
  --------------------------------
 ```
 
-### Object List Pages
+## Object List Pages
 
 Display collections of objects with filtering and pagination
 
@@ -130,7 +128,7 @@ Display collections of objects with filtering and pagination
  ----------------------------------------------------------------
 ```
 
-### Object Detail Pages
+## Object Detail Pages
 
 Display the information of a single object instance and provide access to its methods.
 
@@ -149,7 +147,7 @@ Display the information of a single object instance and provide access to its me
  --------------------------------
 ```
 
-### Method Invocation Modals
+## Method Invocation Modals
 
 Forms for providing arguments to an object's method.
 
