@@ -25,11 +25,3 @@ This simplified programming paradigm, especially when combined with low-code cap
 ## Our Vision
 
 Our vision for Kiwi is to establish it as the default choice for cloud-native development.
-
-## Business Model
-
-We plan to commercialize Kiwi through a cloud service encompassing three core components: a hosted Kiwi runtime, an integrated low-code platform, and an AI-powered development agent.
-
-## Go-to-Market Stragegy
-
-Kiwi's market entry strategy begins with the less critical, low-code sector. Low-code applications are typically less demanding for language maturity, which is ideal for a nascent Kiwi. However, Kiwi's architecture is fully capable of handling critical applications, and as Kiwi matures, we intend to gradually penetrate that sector.
