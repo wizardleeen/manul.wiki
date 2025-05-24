@@ -16,7 +16,7 @@ Kiwi features a syntax comparable to mordern general-purpose languages, yet uses
 
 ## Low-Code Synegy
 
-Kiwi's infrastructure-free model enables natural integration with low-code platforms. For instance, we haved developed "Kiwi Pages," a product that automatically generate low-code style web pages for Kiwi programs. 
+Kiwi's infrastructure-free model enables natural integration with low-code platforms. For instance, we are developing "Kiwi Pages," a product that automatically generate low-code style web pages for Kiwi programs. 
 
 ## AI Enhancement
 
